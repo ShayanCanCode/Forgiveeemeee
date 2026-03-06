@@ -1,36 +1,79 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Forgive Me?</title>
+<title>Forgive Me? 🥺</title>
 
 <style>
+
 body{
-font-family: Arial;
+font-family: "Comic Sans MS", cursive;
 text-align:center;
-background:#ffe6e6;
-margin-top:100px;
+background:#ffe6f0;
+margin-top:120px;
+overflow:hidden;
+}
+
+/* Background crying character */
+.bg{
+position:fixed;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+opacity:0.25;
+z-index:-1;
+}
+
+h1{
+color:#ff4d6d;
+font-size:40px;
+}
+
+p{
+font-size:20px;
+color:#444;
 }
 
 button{
-padding:15px 30px;
+padding:15px 35px;
 font-size:18px;
 margin:10px;
 cursor:pointer;
-position:relative;
+border:none;
+border-radius:30px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.yes{
+background:#ff6b9a;
+color:white;
 }
 
 #noBtn{
+background:#f2f2f2;
 position:absolute;
 }
+
 </style>
 </head>
 
 <body>
 
-<h1>Can you forgive me? ❤️</h1>
+<img class="bg" src="https://media.giphy.com/media/l2QDM9Jnim1YVILXa/giphy.gif">
 
-<button onclick="yesClicked()">Yes</button>
-<button id="noBtn" onmouseover="moveButton()">No</button>
+<h1>I'm really really sorry 🥺💗</h1>
+
+<p>
+I didn't mean to upset you...  
+You're too important to me 💐  
+So pleaseeee forgive me?
+</p>
+
+<button class="yes" onclick="yesClicked()">Okay, I forgive you 💕</button>
+<button id="noBtn" onmouseover="moveButton()">No 😤</button>
 
 <p id="result"></p>
 
@@ -38,7 +81,8 @@ position:absolute;
 
 function yesClicked(){
 document.body.innerHTML = `
-<h1>I knew you would forgive me ❤️</h1>
+<h1>YAYYY 🥰</h1>
+<p>I knew your heart was too sweet to stay mad at me 💗</p>
 <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
 `;
 }
@@ -46,8 +90,8 @@ document.body.innerHTML = `
 function moveButton(){
 let btn = document.getElementById("noBtn");
 
-let x = Math.random() * window.innerWidth - 100;
-let y = Math.random() * window.innerHeight - 50;
+let x = Math.random() * (window.innerWidth - 100);
+let y = Math.random() * (window.innerHeight - 100);
 
 btn.style.left = x + "px";
 btn.style.top = y + "px";
